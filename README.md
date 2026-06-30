@@ -80,24 +80,13 @@ The application is deployed on AWS and integrates multiple cloud services to pro
 ---
 
 # 🏗 System Architecture
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e740d59a-5710-4e88-8491-ab80f9840736" />
 
-```
-                          Users
-                             │
-                             ▼
-                 Next.js Frontend (EC2)
-                             │
-                  HTTPS REST API Requests
-                             │
-                             ▼
-                  Node.js + Express API
-                             │
-      ┌───────────────┬───────────────┬───────────────┐
-      │               │               │
-      ▼               ▼               ▼
- AWS Cognito     Amazon RDS       Amazon S3
- Authentication   PostgreSQL     Property Images
-```
+
+
+
+                     
+
 
 ---
 
